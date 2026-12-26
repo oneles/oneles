@@ -29,14 +29,14 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=oneles&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=oneles&show_icons=true&theme=default&hide_border=true">
-    <img alt="oneles 的 GitHub 统计" src="https://github-readme-stats.vercel.app/api?username=oneles&show_icons=true&hide_border=true" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=oneles&theme=github_dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=oneles&theme=default">
+    <img alt="oneles 的 GitHub 统计" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=oneles&theme=default" />
   </picture>
   &nbsp;&nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=oneles&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=oneles&layout=compact&theme=default&hide_border=true">
-    <img alt="常用语言" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oneles&layout=compact&hide_border=true" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=oneles&theme=github_dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=oneles&theme=default">
+    <img alt="常用语言" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=oneles&theme=default" />
   </picture>
 </div>
